@@ -1,0 +1,11 @@
+face_recognition
+opencv-python
+numpy
+flask
+pyttsx3
+mediapipe
+pydub
+whisper 
+opencv-python
+insightface 
+onnxruntime
